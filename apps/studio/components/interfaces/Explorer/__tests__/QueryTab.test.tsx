@@ -284,7 +284,7 @@ describe('QueryTab save as snippet', () => {
       createMockProfileContext()
     )
 
-    await userEvent.click(await screen.findByRole('button', { name: 'Save query' }))
+    await userEvent.click(await screen.findByRole('button', { name: 'Save' }))
     await userEvent.click(await screen.findByRole('menuitem', { name: 'Save as snippet' }))
 
     await waitFor(() => expect(saves).toHaveLength(1), { timeout: 3000 })
