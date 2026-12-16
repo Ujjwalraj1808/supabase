@@ -32,6 +32,11 @@ const nextConfig = {
   // reactStrictMode: true,
   // swcMinify: true,
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || '/docs',
+  // stop next dev from writing its agent instructions into AGENTS.md
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   images: {
     dangerouslyAllowSVG: false,
     // Some guides add `?v=N` to local image paths for cache busting, which Next.js rejects unless

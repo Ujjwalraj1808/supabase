@@ -55,7 +55,10 @@ const nextConfig = {
     // needed to make the octokit packages work in /changelog
     '@octokit/plugin-paginate-graphql',
   ],
+  // stop next dev from writing its agent instructions into AGENTS.md
+  agentRules: false,
   experimental: {
+    agentUpgrade: false,
     // needed to make the octokit packages work in /changelog
     esmExternals: 'loose',
   },
